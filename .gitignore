@@ -1,0 +1,10 @@
+# Private Notizen für Claude Code (Namen, Pfade, Links) – nie hochladen
+CLAUDE.local.md
+*.local.md
+
+# Testläufe des skill-creator
+*-workspace/
+
+# Systemdateien
+.DS_Store
+Thumbs.db
