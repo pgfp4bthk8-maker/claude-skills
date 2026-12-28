@@ -7,6 +7,7 @@ Eigene Skills für [Claude Code](https://claude.com/claude-code). Ein Skill ist 
 | Skill | Was er macht |
 |---|---|
 | [`rueckfragen`](rueckfragen/SKILL.md) | Bevor eine Web-App oder Funktion gebaut wird, stellt Claude Rückfragen – eine nach der anderen – und fasst am Ende einen abgestimmten Plan zusammen. |
+| [`veroeffentlichen`](veroeffentlichen/SKILL.md) | Bringt eine fertige Version sicher auf GitHub: Versionsnummer, Änderungsliste, Suche nach privaten Daten, Pull Request, Tag und Kontrolle der Live-App. Nur nach ausdrücklichem Ja. |
 
 ## Installieren
 
@@ -22,16 +23,22 @@ mkdir -p ~/.claude/skills
 cp -r rueckfragen ~/.claude/skills/
 ```
 
+```bash
+cp -r veroeffentlichen ~/.claude/skills/
+```
+
 Danach Claude Code neu starten (oder eine neue Sitzung öffnen).
 
 ## Benutzen
 
-Der Skill startet von selbst, wenn du etwas Neues planst, zum Beispiel:
+`rueckfragen` startet von selbst, wenn du etwas Neues planst, zum Beispiel:
 
 - „Ich will eine App für meine Setlisten bauen, frag mich aus.“
 - „Lass uns die neue Export-Funktion erst durchdenken.“
 
-Du kannst ihn auch direkt aufrufen: `/rueckfragen`
+`veroeffentlichen` startet, wenn du „Ja, veröffentlichen“ sagst. Mit „Version vorbereiten“ wird nur geprüft, nichts hochgeladen.
+
+Du kannst beide auch direkt aufrufen: `/rueckfragen` und `/veroeffentlichen`
 
 ## Ändern
 
